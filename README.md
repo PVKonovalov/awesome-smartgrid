@@ -69,6 +69,10 @@
 * [CoMPAS](https://github.com/com-pas) (Co)nfiguration (M)odules for (P)ower industry (A)utomation (S)ystems. This project is to develop open source software components related to IEC 61850 model
 * [GOOSE sniffer](https://github.com/PVKonovalov/goose-sniffer) Simple IEC 61850 GOOSE packet sniffer using libpcap
 
+## Disturbance records (COMTRADE, IEEE C37.111)
+* [SagSwell](https://sagswell.com) Free browser-based COMTRADE viewer (1991/1999/2013, .cfg/.dat/.cff): waveforms, one-cycle RMS with IEEE 1159 sags and swells, ITIC, harmonics, phasors. Files are read locally.
+* [COMTRADE sample files](https://github.com/sagswell/comtrade-sample-files) CC0 synthetic COMTRADE records (132 kV ground fault, voltage sags, harmonics) for testing readers and teaching.
+
 ## Single Line Diagram editors
 * [QElectroTech](https://qelectrotech.org) is a free software to create electric diagrams.
 

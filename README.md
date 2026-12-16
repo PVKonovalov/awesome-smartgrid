@@ -1,5 +1,8 @@
 # Awesome-SmartGrid: A curated list of awesome Smart Grid and IoT frameworks, libraries, and software
 
+## Open educational materials
+* [ECE6378 Machine Learning with Applications in Power Systems - 2026 Fall](https://rpglab.github.io/resources/ECE6378-ML4PS/) How can machine learning forecast demand, detect grid faults, and optimize energy systems? ECE6378, a new graduate course at the University of Houston starting in fall 2026, introduces the fundamentals of machine learning and energy in this field.
+
 ## Tools & Platforms
 * [Power System Block](https://www.powsybl.org), [GitHub](https://github.com/powsybl) The open source set of Power System Blocks in Java, dedicated to grid analysis and simulation
 * [Matpower](https://matpower.org) Free, open-source tools for electric power system simulation and optimization for MATLAB and Octave

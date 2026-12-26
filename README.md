@@ -21,6 +21,7 @@
 * [SOGNO](https://github.com/sogno-platform) The LF Energy project Service-based Open-source Grid automation platform for Network Operation.
 * [Openremote](https://github.com/openremote/openremote) 100% open-source IoT Platform - Integrate your devices, create rules, and analyse and visualise your data.
 * [PMU Connection Tester](https://github.com/GridProtectionAlliance/PMUConnectionTester) is an application used to validate, test and trouble‐shoot connections and data streams from phasor measurement (IEEE C37.118.2) devices as well as graphically visualize their synchophasor data in real‐time.
+* [EzDIS](https://www.ezdis.net/en/free-ocpp-server) — hosted OCPP 1.6J/2.0.1 EV charging server with Shelly/LoRaWAN dynamic load balancing, solar surplus (`SetChargingProfile`), OCPI 2.2.1/2.3.0, open-source Home Assistant integration, and a free no-signup OCPP live test server (`https://www.ezdis.net/en/free-ocpp-server/ocpp-test-server`).
 
 ## Frameworks and libraries
 * [GridCal](https://www.advancedgridinsights.com/gridcal), [GitHub](https://github.com/SanPen/GridCal) A cross-platform power systems solver written in Python with user interface and embedded python console.
